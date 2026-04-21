@@ -1,0 +1,6 @@
+User-agent: *
+
+Disallow: /images/signed-andreas.png
+Disallow: /images/signed-uli.png
+
+Allow: /

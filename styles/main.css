@@ -245,6 +245,34 @@ ul.conditions li p, ol.conditions li p { margin: 0.2rem 0; }
 .foldable-inner { overflow: hidden; }
 .foldable-content.open .foldable-inner { padding: 0.75rem 0 0.5rem; }
 
+/* ===== Notice banner ===== */
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: #fff8e1;
+  border: 1px solid #f5c800;
+  border-radius: 4px;
+  color: #5a4500;
+}
+
+.notice svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  fill: #f5c800;
+  filter: drop-shadow(0 0 0 #000) brightness(0.75);
+}
+
+.notice p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.notice a { color: #0e7095; text-decoration: underline; }
+
 /* ===== Footer ===== */
 .footer {
   margin-top: auto;
